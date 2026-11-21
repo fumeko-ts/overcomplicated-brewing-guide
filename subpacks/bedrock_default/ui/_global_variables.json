@@ -1,6 +1,6 @@
 {
   "$is_overcomplicated_brewing_guide"          : true,
-  "$brewing_guide_subpack_index": 1,// version of the subpack / index of it : can be used to identify which subpacks enabled like ($is_overcomplicated_brewing_guide and ($brewing_guide_subpack_index = 1))
+  "$brewing_guide_subpack_index": 1,
 
   //you can get item id and refined ids useing https://www.planetminecraft.com/texture-pack/item-id-visualizer-mcbe-mcpe/
 
@@ -28,7 +28,7 @@
   "$brewing_guide:glowstone_dust"              : 397,//flat
   "$brewing_guide:dragons_breath"              : 570,//flat
   "$brewing_guide:stone"                       : 1,
-  "$brewing_guide:breeze_rod"                  : 878,//flat
+  "$brewing_guide:breeze_rod"                  : 879,//flat
   "$brewing_guide:cobweb"                      : 30,//flat
   "$brewing_guide:slime_block"                 : 165,
 

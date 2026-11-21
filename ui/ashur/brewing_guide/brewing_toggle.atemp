@@ -16,9 +16,6 @@
 
 {
   "namespace": "brewing_toggle",
-  /*
-    changed how toggles inside this pack are done because the old way was hard to extend cleantly and minimaly
-  */
   "secondary_toggle_properties": {},
   "secondary_toggle@brewing_global.empty_panel": {
     "$toggle_click_sound_volume|default": 1,
@@ -141,7 +138,6 @@
   },
 
   //region tabs
-
   "tab_toggle@brewing_toggle.toggle": {
     "size": "$tab_toggle_size",
     "$toggle_collection_name": "recipe_book_tab_toggles",

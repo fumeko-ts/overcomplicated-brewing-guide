@@ -233,7 +233,7 @@
     "texture": "$brewing_filter_texture",
     "controls": [
       {
-        "disabled_notif@brewing_global.custom_hover_text_renderer": {
+        "disabled_notif@brewing_global.hover_text_renderer": {
           "$translation_keys": "options.dev_nethernet_logging_verbosity.disabled"
         }
       }
@@ -247,7 +247,7 @@
     "layer": 4,
     "controls": [
       {
-        "disabled_notif@brewing_global.custom_hover_text_renderer": {
+        "disabled_notif@brewing_global.hover_text_renderer": {
           "$translation_keys": "options.dev_nethernet_logging_verbosity.disabled"
         }
       },

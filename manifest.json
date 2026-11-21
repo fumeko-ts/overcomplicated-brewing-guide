@@ -3,16 +3,16 @@
   "header": {
     "name": "§lOvercomplicated brewing guide§r",
     "description": "By @Ashura_temps\n§fDiscord: §bhttps://discord.gg/sFnE7zv75t§r",
-    "uuid": "6c85d21f-2d8c-4c9f-897d-53555a0be755",
-    "version": "1.1.0",
+    "uuid": "08229f98-5ac0-4090-ab53-0fbe1bf411fd",
+    "version": "1.1.2",
     "min_engine_version": "1.26.40"
   },
   "modules": [
     {
       "type": "resources",
       "description": "Created by Ashura_temps",
-      "uuid": "9ab64b87-c649-43d5-8403-4ed355716a53",
-      "version": "1.1.0"
+      "uuid": "6a23e1b2-61c4-42e0-8823-f5c5a2ff145a",
+      "version": "1.1.2"
     }
   ],
   "metadata": {
@@ -20,7 +20,10 @@
       //ui code creator
       "Ashura_temps",
       //discord link
-      "https://discord.gg/sFnE7zv75t"
+      "https://discord.gg/sFnE7zv75t",
+      //Offical Pages
+      "https://www.planetminecraft.com/member/ashura_tepes/",
+      "https://www.curseforge.com/members/ashura_tepes/projects"
     ]
   },
   "capabilities": ["pbr"],

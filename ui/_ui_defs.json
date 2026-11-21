@@ -6,7 +6,6 @@
     "ui/ashur/brewing_guide/inventory_area/brewing_potion_slot.atemp",
     "ui/ashur/brewing_guide/inventory_area/modifier_brewing_potion_slot.atemp",
     "ui/ashur/brewing_guide/recipe_book_area/brewing_recipe_book.atemp",
-    "ui/ashur/brewing_guide/recipe_book_area/brewing_recipe_book_grid.atemp",
-    "ui/ashur/common/compatibility/advanced/compatibility_common.atemp"
+    "ui/ashur/brewing_guide/recipe_book_area/brewing_recipe_book_grid.atemp"
   ]
 }

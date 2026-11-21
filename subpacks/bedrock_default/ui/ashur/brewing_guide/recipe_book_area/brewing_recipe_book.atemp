@@ -102,20 +102,20 @@
                 "offset": [6, 19],
                 "controls": [
                   {
-                    "disabled_notif@brewing_global.custom_hover_text_renderer": {
+                    "disabled_notif@brewing_global.hover_text_renderer": {
                       "$translation_keys": "options.dev_nethernet_logging_verbosity.disabled"
                     }
                   },
                   {
                     "filter_locked@brewing_global.empty_image": {
                       "size": [27, 15],
-                      "anchor_from": "bottom_right",
-                      "anchor_to": "bottom_left",
+                      "anchor_from": "right_middle",
+                      "anchor_to": "left_middle",
                       "offset": [3, 0],
                       "texture": "$brewing_filter_texture",
                       "controls": [
                         {
-                          "disabled_notif@brewing_global.custom_hover_text_renderer": {
+                          "disabled_notif@brewing_global.hover_text_renderer": {
                             "$translation_keys": "options.dev_nethernet_logging_verbosity.disabled"
                           }
                         }
@@ -206,7 +206,7 @@
               "book_half@brewing_global.empty_image": {
                 "texture": "textures/ui/dialog_background_opaque",
                 "size": [146, 166],
-                "layer": 1,
+                "layer": -1,
                 "$base_id|default": "$brewing_guide:potion",
                 "$visible_condition|default": "potion_tab",
                 "$index_offset|default": 100,

@@ -89,11 +89,7 @@
   "primary_toggle_properties": {
     "unchecked_hover_control": "hover",
     "checked_hover_control": "hover", 
-    "$secondary_toggle_holder|default": "brewing_global.empty_panel",
-    "variables": {
-      "requires": "($has_potency or $has_duration)",
-      "$secondary_toggle_holder": "brewing_recipe_book_grid.secondary_toggles"
-    },
+    "$secondary_toggle_holder": "brewing_recipe_book_grid.secondary_toggles",
     "controls": [
       {
         "hover@$slot_hover_controller": {
@@ -137,7 +133,7 @@
                 "controls": [
                   {
                     "duration_toggle@brewing_recipe_book_grid.potency_toggle": {
-                      "ignored": "(not $has_duration)",
+                      "visible": "$has_duration",
                       "$secondary_toggle_forced_index": "$duration_toggle_index",
                       "$secondary_toggle_control_name": "('potion_item_' + $duration_toggle_index)",
                       "$secondary_toggle_binding_value": "('#is_potion_item_' + $duration_toggle_index)",
@@ -173,14 +169,14 @@
       },
       {
         "binding_type": "view",
-        "source_property_name": "(#is_secondary_1_selected or #is_secondary_2_selected or #is_parent_selected)",
+        "source_property_name": "(($has_duration or $has_potency) and (#is_secondary_1_selected or #is_secondary_2_selected or #is_parent_selected))",
         "target_property_name": "#visible"
       }
     ]
   },
   "potency_toggle@brewing_toggle.secondary_toggle": {
     "size": "$grid_item_size",
-    "ignored": "(not $has_potency)",                      
+    "visible": "$has_potency",                      
     "$secondary_toggle_extra_properties": "brewing_recipe_book_grid.secondary_toggle_properties",
     "$secondary_toggle_forced_index": "$potency_toggle_index",
     "$secondary_toggle_control_name": "('potion_item_' + $potency_toggle_index)",
@@ -193,7 +189,7 @@
     "controls": [
       {
         "hover@$slot_hover_controller": {
-          "ignored": "($slot_hover_controller = 'brewing_global.empty_panel')",
+          "visible": "(not ($slot_hover_controller = 'brewing_global.empty_panel'))",
           "layer": 7
         }
       },
@@ -220,7 +216,7 @@
       }
     ],
     "controls": [
-      { "hover_text@brewing_global.custom_hover_text_renderer": {} },
+      { "hover_text@brewing_global.hover_text_renderer": {} },
       {
         "checkmark@brewing_global.empty_image": {
           "texture": "$brewing_slot_checkmark_texture",

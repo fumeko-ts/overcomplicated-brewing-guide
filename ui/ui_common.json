@@ -5,18 +5,9 @@
     "$custom_slot_content|default": "common.empty_panel",
     "$item_collection|default": "$item_collection_name",
     "variables": [
-      {
-        "requires": "($item_collection_name = 'brewing_input_item')",
-        "$custom_slot_content": "brewing_potion_slot.brewing_ingredient_item_slot"
-      },
-      {
-        "requires": "($item_collection_name = 'brewing_result_items')",
-        "$custom_slot_content": "brewing_potion_slot.brewing_result_item_slot"
-      },
-      {
-        "requires": "($item_collection_name = 'brewing_fuel_item')",
-        "$custom_slot_content": "brewing_potion_slot.fuel_input_slot"
-      }
+      {"requires":"($item_collection_name = 'brewing_input_item')","$custom_slot_content":"brewing_potion_slot.brewing_ingredient_item_slot"},
+      {"requires":"($item_collection_name = 'brewing_result_items')","$custom_slot_content":"brewing_potion_slot.brewing_result_item_slot"},
+      {"requires":"($item_collection_name = 'brewing_fuel_item')","$custom_slot_content":"brewing_potion_slot.fuel_input_slot"}
     ],
     "modifications": [
       {
