@@ -14,7 +14,7 @@
         "array_name": "controls",
         "operation": "insert_front",
         "value": [
-          {"slot_refrence@$custom_slot_content": {}}
+          {"$custom_slot_content@$custom_slot_content": {}}
         ]
       }
     ]

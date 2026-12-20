@@ -41,9 +41,10 @@
       {"binding_type": "view","source_control_name": "('potion_item_' + $factory_bindings_index + '18')","source_property_name":"(#toggle_state * 18)","target_property_name":"#is_weaving"         },
       {"binding_type": "view","source_control_name": "('potion_item_' + $factory_bindings_index + '19')","source_property_name":"(#toggle_state * 19)","target_property_name":"#is_oozing"          },
       {"binding_type": "view","source_control_name": "('potion_item_' + $factory_bindings_index + '20')","source_property_name":"(#toggle_state * 20)","target_property_name":"#is_infestation"     },
+      {"binding_type": "view","source_control_name": "('potion_item_' + $factory_bindings_index + '21')","source_property_name":"(#toggle_state * 21)","target_property_name":"#is_freezing"        },
       {
         "binding_type": "view",
-        "source_property_name": "(#is_awkward_potion + #is_night_vision + #is_invisibility + #is_leaping + #is_fire_resistance + #is_swiftness + #is_slowness + #is_water_breathing + #is_healing + #is_harming + #is_poison + #is_regeneration + #is_strength + #is_weakness + #is_turtle_master + #is_slow_falling + #is_wind_charging + #is_weaving + #is_oozing + #is_infestation)",
+        "source_property_name": "(#is_awkward_potion + #is_night_vision + #is_invisibility + #is_leaping + #is_fire_resistance + #is_swiftness + #is_slowness + #is_water_breathing + #is_healing + #is_harming + #is_poison + #is_regeneration + #is_strength + #is_weakness + #is_turtle_master + #is_slow_falling + #is_wind_charging + #is_weaving + #is_oozing + #is_infestation + #is_freezing)",
         "target_property_name": "#item_selected_index"
       },
       {

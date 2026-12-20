@@ -69,6 +69,9 @@
     "$brewing_grid_position_17|default": [3, 2],
     "$brewing_grid_position_18|default": [4, 2],
     "$brewing_grid_position_19|default": [5, 2],
+
+    "$brewing_grid_position_20|default": [6, 2],
+
     "$brewing_grid_filler_control|default": "brewing_recipe_book.grid_filler_panel",
 
     "$grid_item_size|default": [18, 18],
@@ -206,7 +209,7 @@
               "book_half@brewing_global.empty_image": {
                 "texture": "textures/ui/dialog_background_opaque",
                 "size": [146, 166],
-                "layer": -1,
+                "layer": 1,
                 "$base_id|default": "$brewing_guide:potion",
                 "$visible_condition|default": "potion_tab",
                 "$index_offset|default": 100,
@@ -305,9 +308,6 @@
   },
   "recipe_grid@brewing_recipe_book_grid.recipe_book_grid": {
     "layer": 3
-  },
-  "grid_filler_panel@brewing_global.empty_panel": {
-    "grid_position": [6, 2]
   },
   "highlight_slot_panel": {
     "type": "panel",

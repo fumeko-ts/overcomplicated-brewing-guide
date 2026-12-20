@@ -26,6 +26,11 @@
     "$brewing_slot_checkmark_texture": "assets/brewing_guide/sprites/recipe_book/recolourful_slot_craftable_secondary_checked",
     "$java_unchecked_default_image": "assets/sprites/recipe_book/tab",
     "$java_checked_default_image": "assets/sprites/recipe_book/tab_selected",
+
+    "$recipe_page_right_default_texture": "assets/sprites/recipe_book/page_backward",
+    "$recipe_page_right_default_hover_texture": "assets/sprites/recipe_book/page_backward_highlighted",
+    "$recipe_page_left_default_texture": "assets/sprites/recipe_book/page_forward",
+    "$recipe_page_left_default_hover_texture": "assets/sprites/recipe_book/page_forward_highlighted",
     "$search_text": " "
   },
   "recipe_book@brewing_global.empty_panel": {
@@ -35,44 +40,56 @@
     "$brewing_text_field_texture|default": "assets/brewing_guide/sprites/recipe_book/text_field",
     "$brewing_filter_texture|default": "assets/brewing_guide/sprites/recipe_book/filter_locked",
     "$brewing_overlay_texture|default": "assets/brewing_guide/sprites/recipe_book/crafting_overlay",
+    
     "$brewing_slot_texture|default": "assets/brewing_guide/sprites/recipe_book/slot_craftable",
     "$brewing_secondary_slot_texture|default": "assets/brewing_guide/sprites/recipe_book/slot_craftable",
     "$brewing_slot_checkmark_texture|default": "assets/brewing_guide/sprites/recipe_book/slot_craftable_secondary_checked",
+
     "$java_unchecked_default_image|default": "assets/brewing_guide/sprites/recipe_book/tab",
     "$java_checked_default_image|default": "assets/brewing_guide/sprites/recipe_book/tab_selected",
+
+    "$recipe_page_right_default_texture|default": "assets/brewing_guide/sprites/recipe_book/page_backward",
+    "$recipe_page_right_default_hover_texture|default": "assets/brewing_guide/sprites/recipe_book/page_backward_highlighted",
+    "$recipe_page_left_default_texture|default": "assets/brewing_guide/sprites/recipe_book/page_forward",
+    "$recipe_page_left_default_hover_texture|default": "assets/brewing_guide/sprites/recipe_book/page_forward_highlighted",
+    
     "$search_text|default": "§o%realmsSettingsScreen.searchBox",
-    
-    "$brewing_grid_dimensions|default": [5, 4],
-    "$brewing_grid_size|default": [125, 100],
-    
+
+    "$brewing_grid_dimensions|default": [5, 5],
+    "$brewing_grid_size|default": [125, 125],
+
     "$brewing_grid_anchor_from|default": "top_right",
     "$brewing_grid_anchor_to|default": "top_right",
-    "$brewing_grid_offset|default": [-11, 31],
+    "$brewing_grid_offset|default": [0, 0],
+    "$clipping_panel_offset|default": [-11, 31],
 
-    "$brewing_grid_position_0|default": [0,0],
-    "$brewing_grid_position_1|default": [1,0],
-    "$brewing_grid_position_2|default": [2,0],
-    "$brewing_grid_position_3|default": [3,0],
-    "$brewing_grid_position_4|default": [4,0],
-    
-    "$brewing_grid_position_5|default": [0,1],
-    "$brewing_grid_position_6|default": [1,1],
-    "$brewing_grid_position_7|default": [2,1],
-    "$brewing_grid_position_8|default": [3,1],
-    "$brewing_grid_position_9|default": [4,1],
-    
-    "$brewing_grid_position_10|default": [0,2],
-    "$brewing_grid_position_11|default": [1,2],
-    "$brewing_grid_position_12|default": [2,2],
-    "$brewing_grid_position_13|default": [3,2],
-    "$brewing_grid_position_14|default": [4,2],
-    
-    "$brewing_grid_position_15|default": [0,3],
-    "$brewing_grid_position_16|default": [1,3],
-    "$brewing_grid_position_17|default": [2,3],
-    "$brewing_grid_position_18|default": [3,3],
-    "$brewing_grid_position_19|default": [4,3],
-    "$brewing_grid_filler_control|default": "brewing_global.empty_panel",
+    "$brewing_grid_position_0|default": [0, 0],
+    "$brewing_grid_position_1|default": [1, 0],
+    "$brewing_grid_position_2|default": [2, 0],
+    "$brewing_grid_position_3|default": [3, 0],
+    "$brewing_grid_position_4|default": [4, 0],
+
+    "$brewing_grid_position_5|default": [0, 1],
+    "$brewing_grid_position_6|default": [1, 1],
+    "$brewing_grid_position_7|default": [2, 1],
+    "$brewing_grid_position_8|default": [3, 1],
+    "$brewing_grid_position_9|default": [4, 1],
+
+    "$brewing_grid_position_10|default": [0, 2],
+    "$brewing_grid_position_11|default": [1, 2],
+    "$brewing_grid_position_12|default": [2, 2],
+    "$brewing_grid_position_13|default": [3, 2],
+    "$brewing_grid_position_14|default": [4, 2],
+
+    "$brewing_grid_position_15|default": [0, 3],
+    "$brewing_grid_position_16|default": [1, 3],
+    "$brewing_grid_position_17|default": [2, 3],
+    "$brewing_grid_position_18|default": [3, 3],
+    "$brewing_grid_position_19|default": [4, 3],
+
+    "$brewing_grid_position_20|default": [0, 4],
+
+    "$brewing_grid_filler_control|default": "brewing_recipe_book_grid.brewing_grid_item_filler",
 
     "$grid_item_size|default": [25, 25],
     "$recipe_overlay_size|default": ["100%c + 8px", "100%c + 8px"],
@@ -85,7 +102,6 @@
     "$slot_hover_controller|default": "brewing_global.empty_panel",
 
     "$checkmark_texture_nineslice_size|default": 0,
-
 
     "$tab_toggle_type|default": "java",
 
@@ -174,19 +190,97 @@
                             ]
                           }
                         },
-                        { "potion@brewing_recipe_book_grid.recipe_book_grid": {} },
                         {
-                          "splash_potion@brewing_recipe_book_grid.recipe_book_grid": {
-                            "$base_id": "$brewing_guide:splash_potion",
-                            "$visible_condition": "splash_potion_tab",
-                            "$index_offset": 200
+                          "recope_clipping_area@brewing_global.empty_panel": {
+                            "size": [125, 100],
+                            "offset": "$clipping_panel_offset",
+                            "anchor_from": "top_right",
+                            "anchor_to": "top_right",
+                            //seems using a clipping panel is not really viable at the moment, eventualy il need to redesign the ui codes
+                            //"clips_children": true,
+                            "controls": [
+                              {
+                                "brewing_grid_wrapper@brewing_global.empty_panel": {
+                                  "offset": "#offset",
+                                  "controls": [
+                                    { "potion@brewing_recipe_book_grid.recipe_book_grid": {} },
+                                    {
+                                      "splash_potion@brewing_recipe_book_grid.recipe_book_grid": {
+                                        "$base_id": "$brewing_guide:splash_potion",
+                                        "$visible_condition": "splash_potion_tab",
+                                        "$index_offset": 200
+                                      }
+                                    },
+                                    {
+                                      "lingering_potion@brewing_recipe_book_grid.recipe_book_grid": {
+                                        "$base_id": "$brewing_guide:lingering_potion",
+                                        "$visible_condition": "lingering_potion_tab",
+                                        "$index_offset": 300
+                                      }
+                                    }
+                                  ],
+                                  "property_bag": {
+                                    "#offset_1": [0, 0],
+                                    "#offset_2": [0, -100]
+                                  },
+                                  "bindings": [
+                                    {
+                                      "binding_type": "view",
+                                      "source_control_name": "recipe_page_left",
+                                      "source_property_name": "(#toggle_state * 1)",
+                                      "target_property_name": "#page_1"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_control_name": "recipe_page_right",
+                                      "source_property_name": "(#toggle_state * 2)",
+                                      "target_property_name": "#page_2"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "(#page_1 + #page_2)",
+                                      "target_property_name": "#current_brewing_page"
+                                    },
+                                    {
+                                      "binding_type": "view",
+                                      "source_property_name": "('#offset_' + #current_brewing_page)",
+                                      "target_property_name": "#offset"
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
                           }
                         },
                         {
-                          "lingering_potion@brewing_recipe_book_grid.recipe_book_grid": {
-                            "$base_id": "$brewing_guide:lingering_potion",
-                            "$visible_condition": "lingering_potion_tab",
-                            "$index_offset": 300
+                          "page_buttons@brewing_global.empty_panel": {
+                            "size": [60, 17],
+                            "anchor_from": "bottom_middle",
+                            "anchor_to": "bottom_middle",
+                            "offset": [0, -13],
+                            "controls": [
+                              { "left_page_toggle_control@brewing_recipe_book.left_page_toggle": {} },
+                              {
+                                "page_count": {
+                                  "type": "label",
+                                  "text": "#text",
+                                  "shadow": true,
+                                  "size": ["default", 10],
+                                  "anchor_from": "center",
+                                  "anchor_to": "center",
+                                  "bindings": [
+                                    {
+                                      "binding_type": "view",
+                                      "binding_condition": "always",
+                                      "source_control_name": "brewing_grid_wrapper",
+                                      "source_property_name": "('\u00a7r' + #current_brewing_page + '/2')",
+                                      "target_property_name": "#text"
+                                    }
+                                  ]
+                                }
+                              },
+                              { "right_page_toggle_control@brewing_recipe_book.right_page_toggle": {} }
+                            ]
                           }
                         }
                       ]
@@ -209,10 +303,57 @@
       }
     ]
   },
+
+  "left_page_toggle@brewing_recipe_book.right_page_toggle": {
+    "$toggle_forced_index": 0,
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "$toggle_control_name": "recipe_page_left",
+    "$toggle_starts_active": true,
+    "$default_page_texture": "$recipe_page_right_default_texture",
+    "$hover_page_texture": "$recipe_page_right_default_hover_texture",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "recipe_page_right",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "right_page_toggle@brewing_toggle.toggle": {
+    "size": [12, 17],
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "$toggle_collection_name": "recipe_page_toggles",
+    "$toggle_forced_index": 1,
+    "$toggle_extra_properties": "brewing_recipe_book.page_button",
+    "$toggle_control_name": "recipe_page_right",
+    "$default_page_texture": "$recipe_page_left_default_texture",
+    "$hover_page_texture": "$recipe_page_left_default_hover_texture",
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "recipe_page_left",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "page_button": {
+    "checked_control": "default_control",
+    "unchecked_control": "default_control",
+    "checked_hover_control": "hover_control",
+    "unchecked_hover_control": "hover_control",
+    "controls": [
+      { "default_control@brewing_global.empty_image": { "size": [12, 17], "texture": "$default_page_texture" } },
+      { "hover_control@brewing_global.empty_image": { "size": [12, 17], "texture": "$hover_page_texture" } }
+    ]
+  },
+
   "tab_template@brewing_toggle.tab_toggle": {
     "$extra_contents": "brewing_recipe_book.center_item_icon"
   },
-  
 
   "center_item_icon@brewing_global.empty_panel": {
     "$remainder|default": 0,

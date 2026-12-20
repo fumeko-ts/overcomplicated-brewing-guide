@@ -33,7 +33,7 @@
         "white_overlay@brewing_global.empty_image": {
           "size": [18, 18],
           "nineslice_size": 2,
-          "texture": "textures/ui/ashur/cell_icons/cell_white.png",
+          "texture": "textures/ui/ashur/cell_icons/cell_white",
           "layer": 12,
           "alpha": 0.1915
         }
@@ -45,17 +45,17 @@
           "color": [0.996, 0.0, 0.008],
           "alpha": 0.19,
           "layer": 4,
-          "texture": "textures/ui/ashur/cell_icons/cell_white.png"
+          "texture": "textures/ui/ashur/cell_icons/cell_white"
         }
       },
       {
         "hover_text_element@brewing_global.hover_text_renderer": {
+          "size": [18, 18],
           "variables": {
             "requires": "$touch",
             "$tooltip_offset": [-19, -1],
             "$tooltip_anchor": "top_right"
-          },
-          "size": [18, 18]
+          }
         }
       },
       {"renderer@brewing_global.item_renderer":{"layer": 6}}
@@ -107,6 +107,7 @@
     "$weaving_action|default": "",
     "$oozing_action|default": "",
     "$infestation_action|default": "",
+    "$freezing_action|default": "",
 
     "$factory_control_identifiers|default": {
       "is_awkward_potion": "$awkward_potion_action",
@@ -128,7 +129,8 @@
       "is_wind_charging": "$wind_charging_action",
       "is_weaving": "$weaving_action",
       "is_oozing": "$oozing_action",
-      "is_infestation": "$infestation_action"
+      "is_infestation": "$infestation_action",
+      "is_freezing": "$freezing_action"
     },
 
     "$factory_binding_values|default": {
@@ -151,7 +153,8 @@
       "#item_index_17": ["is_wind_charging"],
       "#item_index_18": ["is_weaving"],
       "#item_index_19": ["is_oozing"],
-      "#item_index_20": ["is_infestation"]
+      "#item_index_20": ["is_infestation"],
+      "#item_index_21": ["is_freezing"]
     },
     "$factory_binding_refrence|default": "factory_bindings.bindings", // used to customise whats input for the #collection_length (collection length accepts a array like this ["control_id_you_want_to_render"])
 
@@ -177,10 +180,10 @@
       "$weaving_action",
       "$oozing_action",
       "$infestation_action",
+      "$freezing_action",
       "$base_id",
       "$remainder",
       "$item_collection",
-
       "$potion_prefix"
     ],
 
@@ -202,7 +205,7 @@
     ]
   },
 
-  //the def that centralizes all localization keys
+  //the def that centralizes all localization keys (yes i did it manually, yes it was hard to do)
   "text_keys": {
     "type": "panel",
     "property_bag_for_children": "$property_bag_for_children",
@@ -227,6 +230,7 @@
       "#__is_weaving_key": "%brewing.potion.weaving\n§c%brewing.effect.weaving (3:00)",
       "#__is_oozing_key": "%brewing.potion.oozing\n§c%brewing.effect.oozing (3:00)",
       "#__is_infested_key": "%brewing.potion.infested\n§c%brewing.effect.infested (3:00)",
+      "#__is_freezing_key": "%brewing.potion.freezing\n§c%brewing.effect.freezing (0:45)",
 
       "#__potency_is_leaping_key": "%brewing.potion.jump\n§7%brewing.effect.jump %brewing.potency.1 (1:30)",
       "#__potency_is_swiftness_key": "%brewing.potion.moveSpeed\n§7%brewing.effect.moveSpeed %brewing.potency.1 (1:30)\n\n§5%brewing.effect.whenDrank\n§9+40%% %brewing.effect.moveSpeed",
@@ -251,6 +255,7 @@
       "#__duration_is_weakness_key": "%brewing.potion.weakness\n§c%brewing.effect.weakness (4:00)\n\n§5%brewing.effect.whenDrank\n§c-0.7 %brewing.attribute.attack_damage",
       "#__duration_is_turtle_master_key": "%brewing.potion.turtleMaster\n§c%brewing.effect.turtleMaster %brewing.potency.3 (0:40)\n§7%brewing.effect.turtleMaster2 %brewing.potency.2 (0:40)\n\n§5%brewing.effect.whenDrank\n§c-60%% %brewing.effect.moveSpeed",
       "#__duration_is_slow_falling_key": "%brewing.potion.slowFalling\n§7%brewing.effect.slowFalling (4:00)",
+      "#__duration_is_freezing_key": "%brewing.potion.freezing\n§c%brewing.effect.freezing (1:30)",
 
       //ingredient translation keys
       "#__is_fermented_spider_eye_key": "%brewing.ingredient.fermented_spider_eye",
@@ -273,6 +278,7 @@
       "#__is_cobweb_key": "%brewing.ingredient.web",
       "#__is_gunpowder_key": "%brewing.ingredient.gunpowder",
       "#__is_dragons_breath_key": "%brewing.ingredient.dragon_breath",
+      "#__is_ice_ball_key": "%brewing.ingredient.ice_ball",
 
       //modifier ingredients
       "#__is_redstone_key": "%brewing.ingredient.redstone",
@@ -303,6 +309,7 @@
           "#__is_weaving_key": "%brewing.splash.weaving\n§c%brewing.effect.weaving (3:00)",
           "#__is_oozing_key": "%brewing.splash.oozing\n§c%brewing.effect.oozing (3:00)",
           "#__is_infested_key": "%brewing.splash.infested\n§c%brewing.effect.infested (3:00)",
+          "#__is_freezing_key": "%brewing.splash.freezing\n§c%brewing.effect.freezing (0:45)",
 
           "#__potency_is_leaping_key": "%brewing.splash.jump\n§7%brewing.effect.jump %brewing.potency.1 (1:30)",
           "#__potency_is_swiftness_key": "%brewing.splash.moveSpeed\n§7%brewing.effect.moveSpeed %brewing.potency.1 (1:30)\n\n§5%brewing.effect.whenDrank\n§9+40%% %brewing.effect.moveSpeed",
@@ -327,6 +334,7 @@
           "#__duration_is_weakness_key": "%brewing.splash.weakness\n§c%brewing.effect.weakness (4:00)\n\n§5%brewing.effect.whenDrank\n§c-0.7 %brewing.attribute.attack_damage",
           "#__duration_is_turtle_master_key": "%brewing.splash.turtleMaster\n§c%brewing.effect.turtleMaster %brewing.potency.3 (0:40)\n§7%brewing.effect.turtleMaster2 %brewing.potency.2 (0:40)\n\n§5%brewing.effect.whenDrank\n§c-60%% %brewing.effect.moveSpeed",
           "#__duration_is_slow_falling_key": "%brewing.splash.slowFalling\n§7%brewing.effect.slowFalling (4:00)",
+          "#__duration_is_freezing_key": "%brewing.splash.freezing\n§c%brewing.effect.freezing (1:30)",
 
           //ingredient translation keys
           "#__is_fermented_spider_eye_key": "%brewing.ingredient.fermented_spider_eye",
@@ -349,6 +357,7 @@
           "#__is_cobweb_key": "%brewing.ingredient.web",
           "#__is_gunpowder_key": "%brewing.ingredient.gunpowder",
           "#__is_dragons_breath_key": "%brewing.ingredient.dragon_breath",
+          "#__is_ice_ball_key": "%brewing.ingredient.ice_ball",
 
           //modifier ingredients
           "#__is_redstone_key": "%brewing.ingredient.redstone",
@@ -378,6 +387,7 @@
           "#__is_weaving_key": "%brewing.linger.weaving\n§c%brewing.effect.weaving (0:45)",
           "#__is_oozing_key": "%brewing.linger.oozing\n§c%brewing.effect.oozing (0:45)",
           "#__is_infested_key": "%brewing.linger.infested\n§c%brewing.effect.infested (0:45)",
+          "#__is_freezing_key": "%brewing.linger.freezing\n§c%brewing.effect.freezing (0:11)",
 
           "#__potency_is_leaping_key": "%brewing.linger.jump\n§7%brewing.effect.jump %brewing.potency.1 (0:22)",
           "#__potency_is_swiftness_key": "%brewing.linger.moveSpeed\n§7%brewing.effect.moveSpeed %brewing.potency.1 (0:22)\n\n§5%brewing.effect.whenDrank\n§9+40%% %brewing.effect.moveSpeed",
@@ -402,6 +412,7 @@
           "#__duration_is_weakness_key": "%brewing.linger.weakness\n§c%brewing.effect.weakness (1:00)\n\n§5%brewing.effect.whenDrank\n§c-0.7 %brewing.attribute.attack_damage",
           "#__duration_is_turtle_master_key": "%brewing.linger.turtleMaster\n§c%brewing.effect.turtleMaster %brewing.potency.3 (0:10)\n§7%brewing.effect.turtleMaster2 %brewing.potency.2 (0:10)\n\n§5%brewing.effect.whenDrank\n§c-60%% %brewing.effect.moveSpeed",
           "#__duration_is_slow_falling_key": "%brewing.linger.slowFalling\n§7%brewing.effect.slowFalling (1:00)",
+          "#__duration_is_freezing_key": "%brewing.linger.freezing\n§c%brewing.effect.freezing (0:22)",
 
           //ingredient translation keys
           "#__is_fermented_spider_eye_key": "%brewing.ingredient.fermented_spider_eye",
@@ -424,6 +435,7 @@
           "#__is_cobweb_key": "%brewing.ingredient.web",
           "#__is_gunpowder_key": "%brewing.ingredient.gunpowder",
           "#__is_dragons_breath_key": "%brewing.ingredient.dragon_breath",
+          "#__is_ice_ball_key": "%brewing.ingredient.ice_ball",
 
           //modifier ingredients
           "#__is_redstone_key": "%brewing.ingredient.redstone",
@@ -447,6 +459,7 @@
     "$translation_keys": "('#__' + ($potion_prefix + $potion_key_type))",
     "$tooltip_anchor|default": "top_left",
     "$tooltip_offset|default": [19, -1],
+    "allow_clipping": false,
     "controls": [
       {
         "input_postion_tracker": {    

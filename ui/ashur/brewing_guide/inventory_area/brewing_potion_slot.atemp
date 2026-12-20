@@ -136,7 +136,8 @@
     "$wind_charging_action": "brewing_potion_slot.wind_charging_ingredients",
     "$weaving_action": "brewing_potion_slot.weaving_ingredients",
     "$oozing_action": "brewing_potion_slot.oozing_ingredients",
-    "$infestation_action": "brewing_potion_slot.infestation_ingredients"
+    "$infestation_action": "brewing_potion_slot.infestation_ingredients",
+    "$freezing_action": "brewing_potion_slot.freezing_ingredients"
   }, 
   "splash_potion_ingredient_factory@brewing_potion_slot.slot_factory_template": {
     "$factory_name": "splash_potion_ingredient_slot_factory",
@@ -161,7 +162,8 @@
     "$wind_charging_action": "brewing_potion_slot.gunpowder_ingredient",
     "$weaving_action": "brewing_potion_slot.gunpowder_ingredient",
     "$oozing_action": "brewing_potion_slot.gunpowder_ingredient",
-    "$infestation_action": "brewing_potion_slot.gunpowder_ingredient"
+    "$infestation_action": "brewing_potion_slot.gunpowder_ingredient",
+    "$freezing_action": "brewing_potion_slot.gunpowder_ingredient"
   },
   "lingering_potion_ingredient_factory@brewing_potion_slot.slot_factory_template": {
     "$factory_name": "lingering_potion_ingredient_slot_factory",
@@ -186,7 +188,8 @@
     "$wind_charging_action": "brewing_potion_slot.dragons_breath_ingredient",
     "$weaving_action": "brewing_potion_slot.dragons_breath_ingredient",
     "$oozing_action": "brewing_potion_slot.dragons_breath_ingredient",
-    "$infestation_action": "brewing_potion_slot.dragons_breath_ingredient"
+    "$infestation_action": "brewing_potion_slot.dragons_breath_ingredient",
+    "$freezing_action": "brewing_potion_slot.dragons_breath_ingredient"
   },
 
   //potion slot overlay  
@@ -214,7 +217,8 @@
     "$wind_charging_action": "brewing_potion_slot.awkward_potion",
     "$weaving_action": "brewing_potion_slot.awkward_potion",
     "$oozing_action": "brewing_potion_slot.awkward_potion",
-    "$infestation_action": "brewing_potion_slot.awkward_potion"
+    "$infestation_action": "brewing_potion_slot.awkward_potion",
+    "$freezing_action": "brewing_potion_slot.awkward_potion"
   },
 
   //splash potion slot overlay
@@ -242,7 +246,8 @@
     "$wind_charging_action": "brewing_potion_slot.wind_charging_potion",
     "$weaving_action": "brewing_potion_slot.weaving_potion",
     "$oozing_action": "brewing_potion_slot.oozing_potion",
-    "$infestation_action": "brewing_potion_slot.infestation_potion"
+    "$infestation_action": "brewing_potion_slot.infestation_potion",
+    "$freezing_action": "brewing_potion_slot.freezing_potion"
   },
 
   //lingering potion slot overlay
@@ -273,7 +278,8 @@
   "wind_charging_potion@brewing_global.container_item_slot_overlay"   : { "$remainder" : "$brewing_guide:potion_of_wind_charging"     , "$potion_key_type": "is_wind_charging_key"   },
   "weaving_potion@brewing_global.container_item_slot_overlay"         : { "$remainder" : "$brewing_guide:potion_of_weaving"           , "$potion_key_type": "is_weaving_key"         },
   "oozing_potion@brewing_global.container_item_slot_overlay"          : { "$remainder" : "$brewing_guide:potion_of_oozing"            , "$potion_key_type": "is_oozing_key"          },
-  "infestation_potion@brewing_global.container_item_slot_overlay"     : { "$remainder" : "$brewing_guide:potion_of_infestation"       , "$potion_key_type": "is_infested_key"     },
+  "infestation_potion@brewing_global.container_item_slot_overlay"     : { "$remainder" : "$brewing_guide:potion_of_infestation"       , "$potion_key_type": "is_infested_key"        },
+  "freezing_potion@brewing_global.container_item_slot_overlay"        : { "$remainder" : "$brewing_guide:potion_of_freezing"          , "$potion_key_type": "is_freezing_key"        },
 
   //non potion items  
   "awkward_ingredients@brewing_global.container_item_slot_overlay"         : {"$base_id": "$brewing_guide:nether_wart",          "$potion_key_type": "is_nether_wart_key"          },
@@ -296,6 +302,7 @@
   "weaving_ingredients@brewing_global.container_item_slot_overlay"         : {"$base_id": "$brewing_guide:cobweb",               "$potion_key_type": "is_cobweb_key"               },
   "oozing_ingredients@brewing_global.container_item_slot_overlay"          : {"$base_id": "$brewing_guide:slime_block",          "$potion_key_type": "is_slime_block_key"          },
   "infestation_ingredients@brewing_global.container_item_slot_overlay"     : {"$base_id": "$brewing_guide:stone",                "$potion_key_type": "is_stone_key"                },
+  "freezing_ingredients@brewing_global.container_item_slot_overlay"        : {"$base_id": "$brewing_guide:ice_ball",             "$potion_key_type": "is_ice_ball_key"             },
  
   "dragons_breath_ingredient@brewing_global.container_item_slot_overlay"   : {"$base_id": "$brewing_guide:dragons_breath",       "$potion_key_type": "is_dragons_breath_key"       },
   "gunpowder_ingredient@brewing_global.container_item_slot_overlay"        : {"$base_id": "$brewing_guide:gunpowder",            "$potion_key_type": "is_gunpowder_key"            }

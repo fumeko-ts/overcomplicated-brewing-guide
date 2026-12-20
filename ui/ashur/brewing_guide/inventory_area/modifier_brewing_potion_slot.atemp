@@ -17,6 +17,8 @@
 {
   "namespace": "modifier_brewing_potion_slot",
 
+  //how on earth did i even make this
+
   //potion duration
   "duration_potion_factory@brewing_potion_slot.splash_potion_factory": {
     "$factory_name": "duration_potion_factory",
@@ -47,7 +49,8 @@
     "$wind_charging_action": "modifier_brewing_potion_slot.redstone_ingredient",
     "$weaving_action": "modifier_brewing_potion_slot.redstone_ingredient",
     "$oozing_action": "modifier_brewing_potion_slot.redstone_ingredient",
-    "$infestation_action": "modifier_brewing_potion_slot.redstone_ingredient"
+    "$infestation_action": "modifier_brewing_potion_slot.redstone_ingredient",
+    "$freezing_action": "modifier_brewing_potion_slot.redstone_ingredient"
   },
   //potion potency
   "potency_potion_factory@brewing_potion_slot.splash_potion_factory": {
@@ -78,7 +81,8 @@
     "$wind_charging_action": "modifier_brewing_potion_slot.glowstone_ingredient",
     "$weaving_action": "modifier_brewing_potion_slot.glowstone_ingredient",
     "$oozing_action": "modifier_brewing_potion_slot.glowstone_ingredient",
-    "$infestation_action": "modifier_brewing_potion_slot.glowstone_ingredient"
+    "$infestation_action": "modifier_brewing_potion_slot.glowstone_ingredient",
+    "$freezing_action": "modifier_brewing_potion_slot.glowstone_ingredient"
   },
 
   //splash potion variant

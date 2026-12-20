@@ -4,53 +4,57 @@
 
   //you can get item id and refined ids useing https://www.planetminecraft.com/texture-pack/item-id-visualizer-mcbe-mcpe/
 
+  //no eta but at some point i will make this pack support addons at some point
+
   /*base potion item_ids*/
-  "$brewing_guide:potion"                      : 430,//flat
-  "$brewing_guide:splash_potion"               : 571,//flat
-  "$brewing_guide:lingering_potion"            : 572,//flat
+  "$brewing_guide:potion"                      : 430,
+  "$brewing_guide:splash_potion"               : 571,
+  "$brewing_guide:lingering_potion"            : 572,
 
   /*ingredients item_ids*/
-  "$brewing_guide:nether_wart"                 : 294,//flat
-  "$brewing_guide:gunpowder"                   : 331,//flat
-  "$brewing_guide:rabbit_foot"                 : 538,//flat
-  "$brewing_guide:blaze_powder"                : 433,//flat
-  "$brewing_guide:sugar"                       : 419,//flat
-  "$brewing_guide:ghast_tear"                  : 428,//flat
-  "$brewing_guide:spider_eye"                  : 278,//flat
-  "$brewing_guide:magma_cream"                 : 434,//flat
-  "$brewing_guide:glistering_melon"            : 438,//flat
-  "$brewing_guide:golden_carrot"               : 283,//flat
-  "$brewing_guide:pufferfish"                  : 267,//flat
-  "$brewing_guide:turtle_shell"                : 583,//flat
-  "$brewing_guide:phantom_membrane"            : 584,//flat
-  "$brewing_guide:fermented_spider_eye"        : 432,//flat
-  "$brewing_guide:redstone"                    : 376,//flat
-  "$brewing_guide:glowstone_dust"              : 397,//flat
-  "$brewing_guide:dragons_breath"              : 570,//flat
+  "$brewing_guide:nether_wart"                 : 294,
+  "$brewing_guide:gunpowder"                   : 331,
+  "$brewing_guide:rabbit_foot"                 : 538,
+  "$brewing_guide:blaze_powder"                : 433,
+  "$brewing_guide:sugar"                       : 419,
+  "$brewing_guide:ghast_tear"                  : 428,
+  "$brewing_guide:spider_eye"                  : 278,
+  "$brewing_guide:magma_cream"                 : 434,
+  "$brewing_guide:glistering_melon"            : 438,
+  "$brewing_guide:golden_carrot"               : 283,
+  "$brewing_guide:pufferfish"                  : 267,
+  "$brewing_guide:turtle_shell"                : 583,
+  "$brewing_guide:phantom_membrane"            : 584,
+  "$brewing_guide:fermented_spider_eye"        : 432,
+  "$brewing_guide:redstone"                    : 376,
+  "$brewing_guide:glowstone_dust"              : 397,
+  "$brewing_guide:dragons_breath"              : 570,
   "$brewing_guide:stone"                       : 1,
-  "$brewing_guide:breeze_rod"                  : 879,//flat
-  "$brewing_guide:cobweb"                      : 30,//flat
+  "$brewing_guide:breeze_rod"                  : 883,
+  "$brewing_guide:cobweb"                      : 30,
   "$brewing_guide:slime_block"                 : 165,
+  "$brewing_guide:ice_ball"                    : 854,
 
   //potion refined_id's
-  "$brewing_guide:awkward_potion"              : 4,//flat
-  "$brewing_guide:potion_of_night_vision"      : 6,//flat
-  "$brewing_guide:potion_of_invisibility"      : 8,//flat
-  "$brewing_guide:potion_of_leaping"           : 11,//flat
-  "$brewing_guide:potion_of_fire_resistance"   : 13,//flat
-  "$brewing_guide:potion_of_swiftness"         : 16,//flat
-  "$brewing_guide:potion_of_slowness"          : 42,//flat
-  "$brewing_guide:potion_of_water_breathing"   : 20,//flat
-  "$brewing_guide:potion_of_healing"           : 22,//flat
-  "$brewing_guide:potion_of_harming"           : 24,//flat
-  "$brewing_guide:potion_of_poison"            : 27,//flat
-  "$brewing_guide:potion_of_regeneration"      : 30,//flat
-  "$brewing_guide:potion_of_strength"          : 33,//flat
-  "$brewing_guide:potion_of_weakness"          : 35,//flat
-  "$brewing_guide:potion_of_the_turtle_master" : 39,//flat
-  "$brewing_guide:potion_of_slow_falling"      : 41,//flat
-  "$brewing_guide:potion_of_wind_charging"     : 43,//flat
-  "$brewing_guide:potion_of_weaving"           : 44,//flat
-  "$brewing_guide:potion_of_oozing"            : 45,//flat
-  "$brewing_guide:potion_of_infestation"       : 46//flat
+  "$brewing_guide:awkward_potion"              : 4,
+  "$brewing_guide:potion_of_night_vision"      : 6,
+  "$brewing_guide:potion_of_invisibility"      : 8,
+  "$brewing_guide:potion_of_leaping"           : 11,
+  "$brewing_guide:potion_of_fire_resistance"   : 13,
+  "$brewing_guide:potion_of_swiftness"         : 16,
+  "$brewing_guide:potion_of_slowness"          : 42,
+  "$brewing_guide:potion_of_water_breathing"   : 20,
+  "$brewing_guide:potion_of_healing"           : 22,
+  "$brewing_guide:potion_of_harming"           : 24,
+  "$brewing_guide:potion_of_poison"            : 27,
+  "$brewing_guide:potion_of_regeneration"      : 30,
+  "$brewing_guide:potion_of_strength"          : 33,
+  "$brewing_guide:potion_of_weakness"          : 35,
+  "$brewing_guide:potion_of_the_turtle_master" : 39,
+  "$brewing_guide:potion_of_slow_falling"      : 41,
+  "$brewing_guide:potion_of_wind_charging"     : 43,
+  "$brewing_guide:potion_of_weaving"           : 44,
+  "$brewing_guide:potion_of_oozing"            : 45,
+  "$brewing_guide:potion_of_infestation"       : 46,
+  "$brewing_guide:potion_of_freezing"          : 47
 }
